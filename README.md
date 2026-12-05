@@ -32,3 +32,6 @@ Le pipeline utilise `agent { docker { image 'my-maven-git:latest'; args '-v /roo
   ```text
   Hello DevOps, Today is Tuesday, 17 Avril 2026, V1
   ```
+
+## Rapport PDF
+- [Rapport_TP_JenkinsPipeline_HOSAYNI_MOHAMED.pdf](Rapport_TP_JenkinsPipeline_HOSAYNI_MOHAMED.pdf)
